@@ -165,8 +165,8 @@ const ctaBtn = document.getElementById('ctaBtn');
 
 ctaBtn.addEventListener('click', (e) => {
   e.preventDefault(); // prevent default anchor jump
-  const gapSection = document.getElementById('gap');
-  gapSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const targetSection = document.getElementById('overlooked');
+  targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
 
 

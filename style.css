@@ -247,6 +247,29 @@ img { display: block; max-width: 100%; }
 
 .hero-sub strong { color: var(--white); }
 
+/* Manifesto list */
+.hero-manifesto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 2.5rem;
+  animation: fadeSlideDown 0.7s 0.25s ease both;
+}
+
+.manifesto-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.manifesto-icon {
+  color: var(--accent);
+  font-size: 0.65rem;
+  flex-shrink: 0;
+}
+
 /* Stats row */
 .hero-stats {
   display: flex;
